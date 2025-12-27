@@ -1,0 +1,1287 @@
+2025-12-27T10:02:18.775+08:00  INFO 19728 --- [main] com.studentm.StudentMApplication         : Starting StudentMApplication using Java 21.0.2 with PID 19728 (F:\StudentM\target\classes started by zyy in F:\StudentM)
+2025-12-27T10:02:18.785+08:00  INFO 19728 --- [main] com.studentm.StudentMApplication         : No active profile set, falling back to 1 default profile: "default"
+2025-12-27T10:02:19.942+08:00  INFO 19728 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-27T10:02:20.046+08:00  INFO 19728 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 87 ms. Found 6 JPA repository interfaces.
+2025-12-27T10:02:21.458+08:00  INFO 19728 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2025-12-27T10:02:21.475+08:00  INFO 19728 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-12-27T10:02:21.475+08:00  INFO 19728 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.15]
+2025-12-27T10:02:21.645+08:00  INFO 19728 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-12-27T10:02:21.645+08:00  INFO 19728 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2776 ms
+2025-12-27T10:02:21.906+08:00  INFO 19728 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-27T10:02:22.054+08:00  INFO 19728 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.2.13.Final
+2025-12-27T10:02:22.060+08:00  INFO 19728 --- [main] org.hibernate.cfg.Environment            : HHH000406: Using bytecode reflection optimizer
+2025-12-27T10:02:22.568+08:00  INFO 19728 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-27T10:02:22.645+08:00  INFO 19728 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-12-27T10:02:22.901+08:00  INFO 19728 --- [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@52285a5f
+2025-12-27T10:02:22.904+08:00  INFO 19728 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-12-27T10:02:23.023+08:00  WARN 19728 --- [main] org.hibernate.orm.deprecation            : HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-12-27T10:02:23.024+08:00  WARN 19728 --- [main] org.hibernate.orm.deprecation            : HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2025-12-27T10:02:24.741+08:00  INFO 19728 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-12-27T10:02:24.952+08:00  INFO 19728 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-27T10:02:25.402+08:00  INFO 19728 --- [main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-12-27T10:02:26.378+08:00  WARN 19728 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-27T10:02:27.256+08:00  INFO 19728 --- [main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@3152a0a3, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@3405025a, org.springframework.security.web.context.SecurityContextHolderFilter@42d8b670, org.springframework.security.web.header.HeaderWriterFilter@fcd300e, org.springframework.web.filter.CorsFilter@1e686da2, org.springframework.security.web.authentication.logout.LogoutFilter@3327406e, com.studentm.security.JwtAuthenticationFilter@625430f8, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@24cdc97f, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@466d87a1, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@3ce17e4, org.springframework.security.web.session.SessionManagementFilter@5e9c6d8a, org.springframework.security.web.access.ExceptionTranslationFilter@7ce09850, org.springframework.security.web.access.intercept.AuthorizationFilter@2350e46]
+2025-12-27T10:02:27.885+08:00  INFO 19728 --- [main] o.a.k.clients.admin.AdminClientConfig    : AdminClientConfig values: 
+	auto.include.jmx.reporter = true
+	bootstrap.servers = [localhost:9092]
+	client.dns.lookup = use_all_dns_ips
+	client.id = 
+	connections.max.idle.ms = 300000
+	default.api.timeout.ms = 60000
+	metadata.max.age.ms = 300000
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retries = 2147483647
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+
+2025-12-27T10:02:28.019+08:00  INFO 19728 --- [main] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 3.6.0
+2025-12-27T10:02:28.019+08:00  INFO 19728 --- [main] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: 60e845626d8a465a
+2025-12-27T10:02:28.019+08:00  INFO 19728 --- [main] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1766800948017
+2025-12-27T10:02:28.777+08:00  INFO 19728 --- [kafka-admin-client-thread | adminclient-1] o.a.kafka.common.utils.AppInfoParser     : App info kafka.admin.client for adminclient-1 unregistered
+2025-12-27T10:02:28.785+08:00  INFO 19728 --- [kafka-admin-client-thread | adminclient-1] o.apache.kafka.common.metrics.Metrics    : Metrics scheduler closed
+2025-12-27T10:02:28.786+08:00  INFO 19728 --- [kafka-admin-client-thread | adminclient-1] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2025-12-27T10:02:28.787+08:00  INFO 19728 --- [kafka-admin-client-thread | adminclient-1] o.apache.kafka.common.metrics.Metrics    : Metrics reporters closed
+2025-12-27T10:02:28.817+08:00  INFO 19728 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8080 (http) with context path ''
+2025-12-27T10:02:28.855+08:00  INFO 19728 --- [main] o.a.k.clients.consumer.ConsumerConfig    : ConsumerConfig values: 
+	allow.auto.create.topics = true
+	auto.commit.interval.ms = 1000
+	auto.include.jmx.reporter = true
+	auto.offset.reset = earliest
+	bootstrap.servers = [localhost:9092]
+	check.crcs = true
+	client.dns.lookup = use_all_dns_ips
+	client.id = consumer-student-group-1
+	client.rack = 
+	connections.max.idle.ms = 540000
+	default.api.timeout.ms = 60000
+	enable.auto.commit = true
+	exclude.internal.topics = true
+	fetch.max.bytes = 52428800
+	fetch.max.wait.ms = 500
+	fetch.min.bytes = 1
+	group.id = student-group
+	group.instance.id = null
+	heartbeat.interval.ms = 3000
+	interceptor.classes = []
+	internal.leave.group.on.close = true
+	internal.throw.on.fetch.stable.offset.unsupported = false
+	isolation.level = read_uncommitted
+	key.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+	max.partition.fetch.bytes = 1048576
+	max.poll.interval.ms = 300000
+	max.poll.records = 500
+	metadata.max.age.ms = 300000
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partition.assignment.strategy = [class org.apache.kafka.clients.consumer.RangeAssignor, class org.apache.kafka.clients.consumer.CooperativeStickyAssignor]
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	session.timeout.ms = 45000
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	value.deserializer = class org.springframework.kafka.support.serializer.JsonDeserializer
+
+2025-12-27T10:02:28.960+08:00  INFO 19728 --- [main] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 3.6.0
+2025-12-27T10:02:28.961+08:00  INFO 19728 --- [main] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: 60e845626d8a465a
+2025-12-27T10:02:28.961+08:00  INFO 19728 --- [main] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1766800948960
+2025-12-27T10:02:28.963+08:00  INFO 19728 --- [main] o.a.k.clients.consumer.KafkaConsumer     : [Consumer clientId=consumer-student-group-1, groupId=student-group] Subscribed to topic(s): student-events
+2025-12-27T10:02:28.977+08:00  INFO 19728 --- [main] o.a.k.clients.consumer.ConsumerConfig    : ConsumerConfig values: 
+	allow.auto.create.topics = true
+	auto.commit.interval.ms = 1000
+	auto.include.jmx.reporter = true
+	auto.offset.reset = earliest
+	bootstrap.servers = [localhost:9092]
+	check.crcs = true
+	client.dns.lookup = use_all_dns_ips
+	client.id = consumer-student-group-2
+	client.rack = 
+	connections.max.idle.ms = 540000
+	default.api.timeout.ms = 60000
+	enable.auto.commit = true
+	exclude.internal.topics = true
+	fetch.max.bytes = 52428800
+	fetch.max.wait.ms = 500
+	fetch.min.bytes = 1
+	group.id = student-group
+	group.instance.id = null
+	heartbeat.interval.ms = 3000
+	interceptor.classes = []
+	internal.leave.group.on.close = true
+	internal.throw.on.fetch.stable.offset.unsupported = false
+	isolation.level = read_uncommitted
+	key.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+	max.partition.fetch.bytes = 1048576
+	max.poll.interval.ms = 300000
+	max.poll.records = 500
+	metadata.max.age.ms = 300000
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partition.assignment.strategy = [class org.apache.kafka.clients.consumer.RangeAssignor, class org.apache.kafka.clients.consumer.CooperativeStickyAssignor]
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	session.timeout.ms = 45000
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	value.deserializer = class org.springframework.kafka.support.serializer.JsonDeserializer
+
+2025-12-27T10:02:29.016+08:00  INFO 19728 --- [main] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 3.6.0
+2025-12-27T10:02:29.017+08:00  INFO 19728 --- [main] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: 60e845626d8a465a
+2025-12-27T10:02:29.017+08:00  INFO 19728 --- [main] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1766800949016
+2025-12-27T10:02:29.017+08:00  INFO 19728 --- [main] o.a.k.clients.consumer.KafkaConsumer     : [Consumer clientId=consumer-student-group-2, groupId=student-group] Subscribed to topic(s): system-logs
+2025-12-27T10:02:29.036+08:00  INFO 19728 --- [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] org.apache.kafka.clients.Metadata        : [Consumer clientId=consumer-student-group-2, groupId=student-group] Cluster ID: eR5y1ZncTg6IJxktErtyEg
+2025-12-27T10:02:29.037+08:00  INFO 19728 --- [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] org.apache.kafka.clients.Metadata        : [Consumer clientId=consumer-student-group-1, groupId=student-group] Cluster ID: eR5y1ZncTg6IJxktErtyEg
+2025-12-27T10:02:29.048+08:00  INFO 19728 --- [main] com.studentm.StudentMApplication         : Started StudentMApplication in 11.098 seconds (process running for 12.403)
+2025-12-27T10:02:29.048+08:00  INFO 19728 --- [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-student-group-2, groupId=student-group] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null)
+2025-12-27T10:02:29.048+08:00  INFO 19728 --- [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-student-group-1, groupId=student-group] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null)
+2025-12-27T10:02:29.059+08:00  INFO 19728 --- [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-student-group-1, groupId=student-group] (Re-)joining group
+2025-12-27T10:02:29.059+08:00  INFO 19728 --- [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-student-group-2, groupId=student-group] (Re-)joining group
+2025-12-27T10:02:29.100+08:00  INFO 19728 --- [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-student-group-2, groupId=student-group] Request joining group due to: need to re-join with the given member-id: consumer-student-group-2-256c2d0b-5b83-47c6-8713-f045a68d8d4b
+2025-12-27T10:02:29.101+08:00  INFO 19728 --- [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-student-group-2, groupId=student-group] Request joining group due to: rebalance failed due to 'The group member needs to have a valid member id before actually entering a consumer group.' (MemberIdRequiredException)
+2025-12-27T10:02:29.101+08:00  INFO 19728 --- [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-student-group-2, groupId=student-group] (Re-)joining group
+2025-12-27T10:02:29.109+08:00  INFO 19728 --- [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-student-group-1, groupId=student-group] Request joining group due to: need to re-join with the given member-id: consumer-student-group-1-1f5a6497-80cf-43d6-bb27-c7dcaf4b8674
+2025-12-27T10:02:29.110+08:00  INFO 19728 --- [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-student-group-1, groupId=student-group] Request joining group due to: rebalance failed due to 'The group member needs to have a valid member id before actually entering a consumer group.' (MemberIdRequiredException)
+2025-12-27T10:02:29.110+08:00  INFO 19728 --- [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-student-group-1, groupId=student-group] (Re-)joining group
+2025-12-27T10:02:35.130+08:00  INFO 19728 --- [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-student-group-2, groupId=student-group] Successfully joined group with generation Generation{generationId=21, memberId='consumer-student-group-2-256c2d0b-5b83-47c6-8713-f045a68d8d4b', protocol='range'}
+2025-12-27T10:02:35.130+08:00  INFO 19728 --- [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-student-group-1, groupId=student-group] Successfully joined group with generation Generation{generationId=21, memberId='consumer-student-group-1-1f5a6497-80cf-43d6-bb27-c7dcaf4b8674', protocol='range'}
+2025-12-27T10:02:35.157+08:00  INFO 19728 --- [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-student-group-2, groupId=student-group] Finished assignment for group at generation 21: {consumer-student-group-2-256c2d0b-5b83-47c6-8713-f045a68d8d4b=Assignment(partitions=[system-logs-0, system-logs-1]), consumer-student-group-1-1f5a6497-80cf-43d6-bb27-c7dcaf4b8674=Assignment(partitions=[student-events-0, student-events-1, student-events-2])}
+2025-12-27T10:02:35.239+08:00  INFO 19728 --- [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-student-group-2, groupId=student-group] Successfully synced group in generation Generation{generationId=21, memberId='consumer-student-group-2-256c2d0b-5b83-47c6-8713-f045a68d8d4b', protocol='range'}
+2025-12-27T10:02:35.239+08:00  INFO 19728 --- [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-student-group-1, groupId=student-group] Successfully synced group in generation Generation{generationId=21, memberId='consumer-student-group-1-1f5a6497-80cf-43d6-bb27-c7dcaf4b8674', protocol='range'}
+2025-12-27T10:02:35.239+08:00  INFO 19728 --- [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-student-group-2, groupId=student-group] Notifying assignor about the new Assignment(partitions=[system-logs-0, system-logs-1])
+2025-12-27T10:02:35.239+08:00  INFO 19728 --- [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-student-group-1, groupId=student-group] Notifying assignor about the new Assignment(partitions=[student-events-0, student-events-1, student-events-2])
+2025-12-27T10:02:35.246+08:00  INFO 19728 --- [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-student-group-1, groupId=student-group] Adding newly assigned partitions: student-events-0, student-events-1, student-events-2
+2025-12-27T10:02:35.246+08:00  INFO 19728 --- [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-student-group-2, groupId=student-group] Adding newly assigned partitions: system-logs-0, system-logs-1
+2025-12-27T10:02:35.288+08:00  INFO 19728 --- [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-student-group-1, groupId=student-group] Setting offset for partition student-events-0 to the committed offset FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:9092 (id: 1 rack: null)], epoch=4}}
+2025-12-27T10:02:35.288+08:00  INFO 19728 --- [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-student-group-2, groupId=student-group] Setting offset for partition system-logs-0 to the committed offset FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:9092 (id: 1 rack: null)], epoch=4}}
+2025-12-27T10:02:35.288+08:00  INFO 19728 --- [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-student-group-1, groupId=student-group] Setting offset for partition student-events-2 to the committed offset FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:9092 (id: 1 rack: null)], epoch=4}}
+2025-12-27T10:02:35.288+08:00  INFO 19728 --- [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-student-group-2, groupId=student-group] Setting offset for partition system-logs-1 to the committed offset FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:9092 (id: 1 rack: null)], epoch=4}}
+2025-12-27T10:02:35.288+08:00  INFO 19728 --- [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-student-group-1, groupId=student-group] Setting offset for partition student-events-1 to the committed offset FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:9092 (id: 1 rack: null)], epoch=4}}
+2025-12-27T10:02:35.288+08:00  INFO 19728 --- [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : student-group: partitions assigned: [student-events-0, student-events-1, student-events-2]
+2025-12-27T10:02:35.288+08:00  INFO 19728 --- [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : student-group: partitions assigned: [system-logs-0, system-logs-1]
+2025-12-27T10:05:02.177+08:00  INFO 19728 --- [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-27T10:05:02.178+08:00  INFO 19728 --- [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-12-27T10:05:02.180+08:00  INFO 19728 --- [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2025-12-27T10:05:02.748+08:00 DEBUG 19728 --- [http-nio-8080-exec-2] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.is_active,
+        u1_0.last_login,
+        u1_0.password,
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.description,
+        r1_1.name,
+        u1_0.username 
+    from
+        users u1_0 
+    join
+        (user_roles r1_0 
+    join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id) 
+                on u1_0.id=r1_0.user_id 
+        where
+            u1_0.username=?
+2025-12-27T10:05:02.815+08:00 DEBUG 19728 --- [http-nio-8080-exec-2] org.hibernate.SQL                        : 
+    select
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.description,
+        p1_1.method,
+        p1_1.name,
+        p1_1.url_pattern 
+    from
+        role_permissions p1_0 
+    join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        p1_0.role_id=?
+2025-12-27T10:05:02.848+08:00 DEBUG 19728 --- [http-nio-8080-exec-2] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.is_active,
+        u1_0.last_login,
+        u1_0.password,
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.description,
+        r1_1.name,
+        u1_0.username 
+    from
+        users u1_0 
+    join
+        (user_roles r1_0 
+    join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id) 
+                on u1_0.id=r1_0.user_id 
+        where
+            u1_0.username=?
+2025-12-27T10:05:02.991+08:00 DEBUG 19728 --- [http-nio-8080-exec-2] org.hibernate.SQL                        : 
+    insert 
+    into
+        api_statistics
+        (api_name,errorMessage,execution_time,http_method,invoke_time,ip,method_name,request_url,success,user_id,username) 
+    values
+        (?,?,?,?,?,?,?,?,?,?,?)
+2025-12-27T10:06:33.781+08:00 DEBUG 19728 --- [http-nio-8080-exec-5] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.is_active,
+        u1_0.last_login,
+        u1_0.password,
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.description,
+        r1_1.name,
+        u1_0.username 
+    from
+        users u1_0 
+    join
+        (user_roles r1_0 
+    join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id) 
+                on u1_0.id=r1_0.user_id 
+        where
+            u1_0.username=?
+2025-12-27T10:06:33.786+08:00 DEBUG 19728 --- [http-nio-8080-exec-5] org.hibernate.SQL                        : 
+    select
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.description,
+        p1_1.method,
+        p1_1.name,
+        p1_1.url_pattern 
+    from
+        role_permissions p1_0 
+    join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        p1_0.role_id=?
+2025-12-27T10:06:33.982+08:00 DEBUG 19728 --- [http-nio-8080-exec-5] org.hibernate.SQL                        : 
+    select
+        s1_0.id,
+        s1_0.address,
+        s1_0.birth_date,
+        s1_0.class_name,
+        s1_0.created_at,
+        s1_0.email,
+        s1_0.enrollment_date,
+        s1_0.gender,
+        s1_0.major_id,
+        s1_0.name,
+        s1_0.phone,
+        s1_0.student_number,
+        s1_0.updated_at 
+    from
+        students s1_0 
+    order by
+        s1_0.id desc 
+    limit
+        ?,?
+2025-12-27T10:06:34.018+08:00 DEBUG 19728 --- [http-nio-8080-exec-5] org.hibernate.SQL                        : 
+    select
+        m1_0.id,
+        m1_0.code,
+        m1_0.description,
+        m1_0.name 
+    from
+        majors m1_0 
+    where
+        m1_0.id=?
+2025-12-27T10:06:34.033+08:00 DEBUG 19728 --- [http-nio-8080-exec-5] org.hibernate.SQL                        : 
+    select
+        m1_0.id,
+        m1_0.code,
+        m1_0.description,
+        m1_0.name 
+    from
+        majors m1_0 
+    where
+        m1_0.id=?
+2025-12-27T10:06:34.037+08:00 DEBUG 19728 --- [http-nio-8080-exec-5] org.hibernate.SQL                        : 
+    select
+        m1_0.id,
+        m1_0.code,
+        m1_0.description,
+        m1_0.name 
+    from
+        majors m1_0 
+    where
+        m1_0.id=?
+2025-12-27T10:06:34.040+08:00 DEBUG 19728 --- [http-nio-8080-exec-5] org.hibernate.SQL                        : 
+    select
+        m1_0.id,
+        m1_0.code,
+        m1_0.description,
+        m1_0.name 
+    from
+        majors m1_0 
+    where
+        m1_0.id=?
+2025-12-27T10:06:34.047+08:00 DEBUG 19728 --- [http-nio-8080-exec-5] org.hibernate.SQL                        : 
+    select
+        m1_0.id,
+        m1_0.code,
+        m1_0.description,
+        m1_0.name 
+    from
+        majors m1_0 
+    where
+        m1_0.id=?
+2025-12-27T10:06:34.078+08:00 DEBUG 19728 --- [http-nio-8080-exec-5] org.hibernate.SQL                        : 
+    insert 
+    into
+        api_statistics
+        (api_name,errorMessage,execution_time,http_method,invoke_time,ip,method_name,request_url,success,user_id,username) 
+    values
+        (?,?,?,?,?,?,?,?,?,?,?)
+2025-12-27T10:08:12.342+08:00 DEBUG 19728 --- [http-nio-8080-exec-9] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.is_active,
+        u1_0.last_login,
+        u1_0.password,
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.description,
+        r1_1.name,
+        u1_0.username 
+    from
+        users u1_0 
+    join
+        (user_roles r1_0 
+    join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id) 
+                on u1_0.id=r1_0.user_id 
+        where
+            u1_0.username=?
+2025-12-27T10:08:12.346+08:00 DEBUG 19728 --- [http-nio-8080-exec-9] org.hibernate.SQL                        : 
+    select
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.description,
+        p1_1.method,
+        p1_1.name,
+        p1_1.url_pattern 
+    from
+        role_permissions p1_0 
+    join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        p1_0.role_id=?
+2025-12-27T10:08:12.374+08:00 DEBUG 19728 --- [http-nio-8080-exec-9] org.hibernate.SQL                        : 
+    select
+        s1_0.id,
+        s1_0.address,
+        s1_0.birth_date,
+        s1_0.class_name,
+        s1_0.created_at,
+        s1_0.email,
+        s1_0.enrollment_date,
+        s1_0.gender,
+        s1_0.major_id,
+        s1_0.name,
+        s1_0.phone,
+        s1_0.student_number,
+        s1_0.updated_at 
+    from
+        students s1_0 
+    order by
+        s1_0.id desc 
+    limit
+        ?,?
+2025-12-27T10:08:12.378+08:00 DEBUG 19728 --- [http-nio-8080-exec-9] org.hibernate.SQL                        : 
+    select
+        m1_0.id,
+        m1_0.code,
+        m1_0.description,
+        m1_0.name 
+    from
+        majors m1_0 
+    where
+        m1_0.id=?
+2025-12-27T10:08:12.382+08:00 DEBUG 19728 --- [http-nio-8080-exec-9] org.hibernate.SQL                        : 
+    select
+        m1_0.id,
+        m1_0.code,
+        m1_0.description,
+        m1_0.name 
+    from
+        majors m1_0 
+    where
+        m1_0.id=?
+2025-12-27T10:08:12.384+08:00 DEBUG 19728 --- [http-nio-8080-exec-9] org.hibernate.SQL                        : 
+    select
+        m1_0.id,
+        m1_0.code,
+        m1_0.description,
+        m1_0.name 
+    from
+        majors m1_0 
+    where
+        m1_0.id=?
+2025-12-27T10:08:12.417+08:00 DEBUG 19728 --- [http-nio-8080-exec-9] org.hibernate.SQL                        : 
+    select
+        m1_0.id,
+        m1_0.code,
+        m1_0.description,
+        m1_0.name 
+    from
+        majors m1_0 
+    where
+        m1_0.id=?
+2025-12-27T10:08:12.421+08:00 DEBUG 19728 --- [http-nio-8080-exec-9] org.hibernate.SQL                        : 
+    select
+        m1_0.id,
+        m1_0.code,
+        m1_0.description,
+        m1_0.name 
+    from
+        majors m1_0 
+    where
+        m1_0.id=?
+2025-12-27T10:08:12.433+08:00 DEBUG 19728 --- [http-nio-8080-exec-9] org.hibernate.SQL                        : 
+    insert 
+    into
+        api_statistics
+        (api_name,errorMessage,execution_time,http_method,invoke_time,ip,method_name,request_url,success,user_id,username) 
+    values
+        (?,?,?,?,?,?,?,?,?,?,?)
+2025-12-27T10:10:06.736+08:00 DEBUG 19728 --- [http-nio-8080-exec-1] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.is_active,
+        u1_0.last_login,
+        u1_0.password,
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.description,
+        r1_1.name,
+        u1_0.username 
+    from
+        users u1_0 
+    join
+        (user_roles r1_0 
+    join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id) 
+                on u1_0.id=r1_0.user_id 
+        where
+            u1_0.username=?
+2025-12-27T10:10:06.740+08:00 DEBUG 19728 --- [http-nio-8080-exec-1] org.hibernate.SQL                        : 
+    select
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.description,
+        p1_1.method,
+        p1_1.name,
+        p1_1.url_pattern 
+    from
+        role_permissions p1_0 
+    join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        p1_0.role_id=?
+2025-12-27T10:10:06.800+08:00 DEBUG 19728 --- [http-nio-8080-exec-1] org.hibernate.SQL                        : 
+    select
+        s1_0.id,
+        s1_0.address,
+        s1_0.birth_date,
+        s1_0.class_name,
+        s1_0.created_at,
+        s1_0.email,
+        s1_0.enrollment_date,
+        s1_0.gender,
+        m1_0.id,
+        m1_0.code,
+        m1_0.description,
+        m1_0.name,
+        s1_0.name,
+        s1_0.phone,
+        s1_0.student_number,
+        s1_0.updated_at 
+    from
+        students s1_0 
+    left join
+        majors m1_0 
+            on m1_0.id=s1_0.major_id 
+    where
+        s1_0.id=?
+2025-12-27T10:10:06.809+08:00 DEBUG 19728 --- [http-nio-8080-exec-1] org.hibernate.SQL                        : 
+    insert 
+    into
+        api_statistics
+        (api_name,errorMessage,execution_time,http_method,invoke_time,ip,method_name,request_url,success,user_id,username) 
+    values
+        (?,?,?,?,?,?,?,?,?,?,?)
+2025-12-27T10:11:19.163+08:00 DEBUG 19728 --- [http-nio-8080-exec-3] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.is_active,
+        u1_0.last_login,
+        u1_0.password,
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.description,
+        r1_1.name,
+        u1_0.username 
+    from
+        users u1_0 
+    join
+        (user_roles r1_0 
+    join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id) 
+                on u1_0.id=r1_0.user_id 
+        where
+            u1_0.username=?
+2025-12-27T10:11:19.167+08:00 DEBUG 19728 --- [http-nio-8080-exec-3] org.hibernate.SQL                        : 
+    select
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.description,
+        p1_1.method,
+        p1_1.name,
+        p1_1.url_pattern 
+    from
+        role_permissions p1_0 
+    join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        p1_0.role_id=?
+2025-12-27T10:11:19.223+08:00  WARN 19728 --- [http-nio-8080-exec-3] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<com.studentm.dto.StudentDTO> com.studentm.controller.StudentController.createStudent(com.studentm.dto.StudentDTO): [Field error in object 'studentDTO' on field 'studentNumber': rejected value [20240001]; codes [Pattern.studentDTO.studentNumber,Pattern.studentNumber,Pattern.java.lang.String,Pattern]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [studentDTO.studentNumber,studentNumber]; arguments []; default message [studentNumber],[Ljakarta.validation.constraints.Pattern$Flag;@71f0d43c,^[0-9]{10}$]; default message [学号必须是10位数字]] ]
+2025-12-27T10:11:19.242+08:00 DEBUG 19728 --- [http-nio-8080-exec-3] org.hibernate.SQL                        : 
+    insert 
+    into
+        api_statistics
+        (api_name,errorMessage,execution_time,http_method,invoke_time,ip,method_name,request_url,success,user_id,username) 
+    values
+        (?,?,?,?,?,?,?,?,?,?,?)
+2025-12-27T10:11:29.145+08:00  INFO 19728 --- [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-student-group-1, groupId=student-group] Node -1 disconnected.
+2025-12-27T10:11:29.237+08:00  INFO 19728 --- [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-student-group-2, groupId=student-group] Node -1 disconnected.
+2025-12-27T10:13:39.716+08:00 DEBUG 19728 --- [http-nio-8080-exec-5] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.is_active,
+        u1_0.last_login,
+        u1_0.password,
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.description,
+        r1_1.name,
+        u1_0.username 
+    from
+        users u1_0 
+    join
+        (user_roles r1_0 
+    join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id) 
+                on u1_0.id=r1_0.user_id 
+        where
+            u1_0.username=?
+2025-12-27T10:13:39.722+08:00 DEBUG 19728 --- [http-nio-8080-exec-5] org.hibernate.SQL                        : 
+    select
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.description,
+        p1_1.method,
+        p1_1.name,
+        p1_1.url_pattern 
+    from
+        role_permissions p1_0 
+    join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        p1_0.role_id=?
+2025-12-27T10:13:39.855+08:00 DEBUG 19728 --- [http-nio-8080-exec-5] org.hibernate.SQL                        : 
+    select
+        s1_0.id 
+    from
+        students s1_0 
+    where
+        s1_0.student_number=? 
+    limit
+        ?
+2025-12-27T10:13:39.862+08:00 DEBUG 19728 --- [http-nio-8080-exec-5] org.hibernate.SQL                        : 
+    select
+        m1_0.id,
+        m1_0.code,
+        m1_0.description,
+        m1_0.name 
+    from
+        majors m1_0 
+    where
+        m1_0.id=?
+2025-12-27T10:13:39.870+08:00 DEBUG 19728 --- [http-nio-8080-exec-5] org.hibernate.SQL                        : 
+    insert 
+    into
+        students
+        (address,birth_date,class_name,created_at,email,enrollment_date,gender,major_id,name,phone,student_number,updated_at) 
+    values
+        (?,?,?,?,?,?,?,?,?,?,?,?)
+2025-12-27T10:13:39.978+08:00  INFO 19728 --- [http-nio-8080-exec-5] o.a.k.clients.producer.ProducerConfig    : Idempotence will be disabled because acks is set to 1, not set to 'all'.
+2025-12-27T10:13:39.986+08:00  INFO 19728 --- [http-nio-8080-exec-5] o.a.k.clients.producer.ProducerConfig    : ProducerConfig values: 
+	acks = 1
+	auto.include.jmx.reporter = true
+	batch.size = 16384
+	bootstrap.servers = [localhost:9092]
+	buffer.memory = 33554432
+	client.dns.lookup = use_all_dns_ips
+	client.id = producer-1
+	compression.type = none
+	connections.max.idle.ms = 540000
+	delivery.timeout.ms = 120000
+	enable.idempotence = false
+	interceptor.classes = []
+	key.serializer = class org.apache.kafka.common.serialization.StringSerializer
+	linger.ms = 0
+	max.block.ms = 60000
+	max.in.flight.requests.per.connection = 5
+	max.request.size = 1048576
+	metadata.max.age.ms = 300000
+	metadata.max.idle.ms = 300000
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partitioner.adaptive.partitioning.enable = true
+	partitioner.availability.timeout.ms = 0
+	partitioner.class = null
+	partitioner.ignore.keys = false
+	receive.buffer.bytes = 32768
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retries = 3
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	transaction.timeout.ms = 60000
+	transactional.id = null
+	value.serializer = class org.springframework.kafka.support.serializer.JsonSerializer
+
+2025-12-27T10:13:40.045+08:00  INFO 19728 --- [http-nio-8080-exec-5] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 3.6.0
+2025-12-27T10:13:40.045+08:00  INFO 19728 --- [http-nio-8080-exec-5] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: 60e845626d8a465a
+2025-12-27T10:13:40.045+08:00  INFO 19728 --- [http-nio-8080-exec-5] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1766801620045
+2025-12-27T10:13:40.057+08:00  INFO 19728 --- [kafka-producer-network-thread | producer-1] org.apache.kafka.clients.Metadata        : [Producer clientId=producer-1] Cluster ID: eR5y1ZncTg6IJxktErtyEg
+2025-12-27T10:13:40.091+08:00 DEBUG 19728 --- [http-nio-8080-exec-5] org.hibernate.SQL                        : 
+    insert 
+    into
+        api_statistics
+        (api_name,errorMessage,execution_time,http_method,invoke_time,ip,method_name,request_url,success,user_id,username) 
+    values
+        (?,?,?,?,?,?,?,?,?,?,?)
+2025-12-27T10:13:40.186+08:00  INFO 19728 --- [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] c.studentm.kafka.KafkaConsumerService    : 收到学生事件: STUDENT_CREATED, 数据: {createdBy=system, studentNumber=2024000001, name=李四, id=8}
+2025-12-27T10:13:40.186+08:00  INFO 19728 --- [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] c.studentm.kafka.KafkaConsumerService    : 处理学生创建事件: 学号=2024000001, 姓名=李四
+2025-12-27T10:20:05.137+08:00 DEBUG 19728 --- [http-nio-8080-exec-6] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.is_active,
+        u1_0.last_login,
+        u1_0.password,
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.description,
+        r1_1.name,
+        u1_0.username 
+    from
+        users u1_0 
+    join
+        (user_roles r1_0 
+    join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id) 
+                on u1_0.id=r1_0.user_id 
+        where
+            u1_0.username=?
+2025-12-27T10:20:05.143+08:00 DEBUG 19728 --- [http-nio-8080-exec-6] org.hibernate.SQL                        : 
+    select
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.description,
+        p1_1.method,
+        p1_1.name,
+        p1_1.url_pattern 
+    from
+        role_permissions p1_0 
+    join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        p1_0.role_id=?
+2025-12-27T10:20:05.168+08:00 DEBUG 19728 --- [http-nio-8080-exec-6] org.hibernate.SQL                        : 
+    select
+        s1_0.id,
+        s1_0.address,
+        s1_0.birth_date,
+        s1_0.class_name,
+        s1_0.created_at,
+        s1_0.email,
+        s1_0.enrollment_date,
+        s1_0.gender,
+        m1_0.id,
+        m1_0.code,
+        m1_0.description,
+        m1_0.name,
+        s1_0.name,
+        s1_0.phone,
+        s1_0.student_number,
+        s1_0.updated_at 
+    from
+        students s1_0 
+    left join
+        majors m1_0 
+            on m1_0.id=s1_0.major_id 
+    where
+        s1_0.id=?
+2025-12-27T10:20:05.228+08:00 DEBUG 19728 --- [http-nio-8080-exec-6] org.hibernate.SQL                        : 
+    update
+        students 
+    set
+        address=?,
+        birth_date=?,
+        class_name=?,
+        created_at=?,
+        email=?,
+        enrollment_date=?,
+        gender=?,
+        major_id=?,
+        name=?,
+        phone=?,
+        student_number=?,
+        updated_at=? 
+    where
+        id=?
+2025-12-27T10:20:05.258+08:00 DEBUG 19728 --- [http-nio-8080-exec-6] org.hibernate.SQL                        : 
+    insert 
+    into
+        api_statistics
+        (api_name,errorMessage,execution_time,http_method,invoke_time,ip,method_name,request_url,success,user_id,username) 
+    values
+        (?,?,?,?,?,?,?,?,?,?,?)
+2025-12-27T10:20:05.266+08:00  INFO 19728 --- [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] c.studentm.kafka.KafkaConsumerService    : 收到学生事件: STUDENT_UPDATED, 数据: {updatedBy=system, studentNumber=2024000001, id=8}
+2025-12-27T10:20:05.267+08:00  INFO 19728 --- [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] c.studentm.kafka.KafkaConsumerService    : 处理学生更新事件: ID=8, 学号=2024000001
+2025-12-27T10:21:37.018+08:00 DEBUG 19728 --- [http-nio-8080-exec-2] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.is_active,
+        u1_0.last_login,
+        u1_0.password,
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.description,
+        r1_1.name,
+        u1_0.username 
+    from
+        users u1_0 
+    join
+        (user_roles r1_0 
+    join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id) 
+                on u1_0.id=r1_0.user_id 
+        where
+            u1_0.username=?
+2025-12-27T10:21:37.045+08:00 DEBUG 19728 --- [http-nio-8080-exec-2] org.hibernate.SQL                        : 
+    select
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.description,
+        p1_1.method,
+        p1_1.name,
+        p1_1.url_pattern 
+    from
+        role_permissions p1_0 
+    join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        p1_0.role_id=?
+2025-12-27T10:21:37.183+08:00 DEBUG 19728 --- [http-nio-8080-exec-2] org.hibernate.SQL                        : 
+    select
+        count(*) 
+    from
+        api_statistics a1_0
+2025-12-27T10:21:37.204+08:00 DEBUG 19728 --- [http-nio-8080-exec-2] org.hibernate.SQL                        : 
+    select
+        a1_0.id,
+        a1_0.api_name,
+        a1_0.errorMessage,
+        a1_0.execution_time,
+        a1_0.http_method,
+        a1_0.invoke_time,
+        a1_0.ip,
+        a1_0.method_name,
+        a1_0.request_url,
+        a1_0.success,
+        a1_0.user_id,
+        a1_0.username 
+    from
+        api_statistics a1_0 
+    where
+        a1_0.invoke_time between ? and ?
+2025-12-27T10:21:37.220+08:00 DEBUG 19728 --- [http-nio-8080-exec-2] org.hibernate.SQL                        : 
+    select
+        a1_0.id,
+        a1_0.api_name,
+        a1_0.errorMessage,
+        a1_0.execution_time,
+        a1_0.http_method,
+        a1_0.invoke_time,
+        a1_0.ip,
+        a1_0.method_name,
+        a1_0.request_url,
+        a1_0.success,
+        a1_0.user_id,
+        a1_0.username 
+    from
+        api_statistics a1_0
+2025-12-27T10:21:37.239+08:00 DEBUG 19728 --- [http-nio-8080-exec-2] org.hibernate.SQL                        : 
+    select
+        a1_0.id,
+        a1_0.api_name,
+        a1_0.errorMessage,
+        a1_0.execution_time,
+        a1_0.http_method,
+        a1_0.invoke_time,
+        a1_0.ip,
+        a1_0.method_name,
+        a1_0.request_url,
+        a1_0.success,
+        a1_0.user_id,
+        a1_0.username 
+    from
+        api_statistics a1_0
+2025-12-27T10:21:37.259+08:00 DEBUG 19728 --- [http-nio-8080-exec-2] org.hibernate.SQL                        : 
+    select
+        a1_0.api_name,
+        count(a1_0.id) 
+    from
+        api_statistics a1_0 
+    group by
+        a1_0.api_name 
+    order by
+        2 desc 
+    limit
+        ?,?
+2025-12-27T10:21:37.264+08:00 DEBUG 19728 --- [http-nio-8080-exec-2] org.hibernate.SQL                        : 
+    select
+        count(a1_0.id) 
+    from
+        api_statistics a1_0 
+    group by
+        a1_0.api_name
+2025-12-27T10:21:37.281+08:00 DEBUG 19728 --- [http-nio-8080-exec-2] org.hibernate.SQL                        : 
+    insert 
+    into
+        api_statistics
+        (api_name,errorMessage,execution_time,http_method,invoke_time,ip,method_name,request_url,success,user_id,username) 
+    values
+        (?,?,?,?,?,?,?,?,?,?,?)
+2025-12-27T10:23:05.291+08:00  INFO 19728 --- [kafka-producer-network-thread | producer-1] org.apache.kafka.clients.NetworkClient   : [Producer clientId=producer-1] Node -1 disconnected.
+2025-12-27T10:24:11.739+08:00 DEBUG 19728 --- [http-nio-8080-exec-8] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.is_active,
+        u1_0.last_login,
+        u1_0.password,
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.description,
+        r1_1.name,
+        u1_0.username 
+    from
+        users u1_0 
+    join
+        (user_roles r1_0 
+    join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id) 
+                on u1_0.id=r1_0.user_id 
+        where
+            u1_0.username=?
+2025-12-27T10:24:11.743+08:00 DEBUG 19728 --- [http-nio-8080-exec-8] org.hibernate.SQL                        : 
+    select
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.description,
+        p1_1.method,
+        p1_1.name,
+        p1_1.url_pattern 
+    from
+        role_permissions p1_0 
+    join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        p1_0.role_id=?
+2025-12-27T10:24:11.769+08:00 DEBUG 19728 --- [http-nio-8080-exec-8] org.hibernate.SQL                        : 
+    select
+        a1_0.api_name,
+        count(a1_0.id) 
+    from
+        api_statistics a1_0 
+    group by
+        a1_0.api_name 
+    order by
+        2 desc 
+    limit
+        ?,?
+2025-12-27T10:24:11.776+08:00 DEBUG 19728 --- [http-nio-8080-exec-8] org.hibernate.SQL                        : 
+    insert 
+    into
+        api_statistics
+        (api_name,errorMessage,execution_time,http_method,invoke_time,ip,method_name,request_url,success,user_id,username) 
+    values
+        (?,?,?,?,?,?,?,?,?,?,?)
+2025-12-27T10:24:32.347+08:00 DEBUG 19728 --- [http-nio-8080-exec-5] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.is_active,
+        u1_0.last_login,
+        u1_0.password,
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.description,
+        r1_1.name,
+        u1_0.username 
+    from
+        users u1_0 
+    join
+        (user_roles r1_0 
+    join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id) 
+                on u1_0.id=r1_0.user_id 
+        where
+            u1_0.username=?
+2025-12-27T10:24:32.350+08:00 DEBUG 19728 --- [http-nio-8080-exec-5] org.hibernate.SQL                        : 
+    select
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.description,
+        p1_1.method,
+        p1_1.name,
+        p1_1.url_pattern 
+    from
+        role_permissions p1_0 
+    join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        p1_0.role_id=?
+2025-12-27T10:24:32.400+08:00 DEBUG 19728 --- [http-nio-8080-exec-5] org.hibernate.SQL                        : 
+    select
+        a1_0.id,
+        a1_0.api_name,
+        a1_0.errorMessage,
+        a1_0.execution_time,
+        a1_0.http_method,
+        a1_0.invoke_time,
+        a1_0.ip,
+        a1_0.method_name,
+        a1_0.request_url,
+        a1_0.success,
+        a1_0.user_id,
+        a1_0.username 
+    from
+        api_statistics a1_0 
+    order by
+        a1_0.invoke_time desc 
+    limit
+        ?,?
+2025-12-27T10:24:32.412+08:00 DEBUG 19728 --- [http-nio-8080-exec-5] org.hibernate.SQL                        : 
+    select
+        count(a1_0.id) 
+    from
+        api_statistics a1_0
+2025-12-27T10:24:32.420+08:00 DEBUG 19728 --- [http-nio-8080-exec-5] org.hibernate.SQL                        : 
+    insert 
+    into
+        api_statistics
+        (api_name,errorMessage,execution_time,http_method,invoke_time,ip,method_name,request_url,success,user_id,username) 
+    values
+        (?,?,?,?,?,?,?,?,?,?,?)
+2025-12-27T10:25:31.989+08:00  INFO 19728 --- [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-student-group-1, groupId=student-group] Revoke previously assigned partitions student-events-0, student-events-1, student-events-2
+2025-12-27T10:25:31.989+08:00  INFO 19728 --- [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-student-group-2, groupId=student-group] Revoke previously assigned partitions system-logs-0, system-logs-1
+2025-12-27T10:25:31.992+08:00  INFO 19728 --- [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : student-group: partitions revoked: [student-events-0, student-events-1, student-events-2]
+2025-12-27T10:25:31.992+08:00  INFO 19728 --- [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : student-group: partitions revoked: [system-logs-0, system-logs-1]
+2025-12-27T10:25:31.992+08:00  INFO 19728 --- [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-student-group-1, groupId=student-group] Member consumer-student-group-1-1f5a6497-80cf-43d6-bb27-c7dcaf4b8674 sending LeaveGroup request to coordinator localhost:9092 (id: 2147483646 rack: null) due to the consumer unsubscribed from all topics
+2025-12-27T10:25:31.992+08:00  INFO 19728 --- [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-student-group-2, groupId=student-group] Member consumer-student-group-2-256c2d0b-5b83-47c6-8713-f045a68d8d4b sending LeaveGroup request to coordinator localhost:9092 (id: 2147483646 rack: null) due to the consumer unsubscribed from all topics
+2025-12-27T10:25:31.993+08:00  INFO 19728 --- [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-student-group-1, groupId=student-group] Resetting generation and member id due to: consumer pro-actively leaving the group
+2025-12-27T10:25:31.993+08:00  INFO 19728 --- [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-student-group-2, groupId=student-group] Resetting generation and member id due to: consumer pro-actively leaving the group
+2025-12-27T10:25:31.993+08:00  INFO 19728 --- [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-student-group-1, groupId=student-group] Request joining group due to: consumer pro-actively leaving the group
+2025-12-27T10:25:31.993+08:00  INFO 19728 --- [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-student-group-2, groupId=student-group] Request joining group due to: consumer pro-actively leaving the group
+2025-12-27T10:25:31.993+08:00  INFO 19728 --- [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] o.a.k.clients.consumer.KafkaConsumer     : [Consumer clientId=consumer-student-group-2, groupId=student-group] Unsubscribed all topics or patterns and assigned partitions
+2025-12-27T10:25:31.993+08:00  INFO 19728 --- [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.a.k.clients.consumer.KafkaConsumer     : [Consumer clientId=consumer-student-group-1, groupId=student-group] Unsubscribed all topics or patterns and assigned partitions
+2025-12-27T10:25:31.995+08:00  INFO 19728 --- [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-student-group-1, groupId=student-group] Resetting generation and member id due to: consumer pro-actively leaving the group
+2025-12-27T10:25:31.995+08:00  INFO 19728 --- [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-student-group-2, groupId=student-group] Resetting generation and member id due to: consumer pro-actively leaving the group
+2025-12-27T10:25:31.995+08:00  INFO 19728 --- [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-student-group-2, groupId=student-group] Request joining group due to: consumer pro-actively leaving the group
+2025-12-27T10:25:31.995+08:00  INFO 19728 --- [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-student-group-1, groupId=student-group] Request joining group due to: consumer pro-actively leaving the group
+2025-12-27T10:25:32.269+08:00  INFO 19728 --- [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.apache.kafka.common.metrics.Metrics    : Metrics scheduler closed
+2025-12-27T10:25:32.269+08:00  INFO 19728 --- [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2025-12-27T10:25:32.270+08:00  INFO 19728 --- [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.apache.kafka.common.metrics.Metrics    : Metrics reporters closed
+2025-12-27T10:25:32.272+08:00  INFO 19728 --- [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.a.kafka.common.utils.AppInfoParser     : App info kafka.consumer for consumer-student-group-1 unregistered
+2025-12-27T10:25:32.273+08:00  INFO 19728 --- [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : student-group: Consumer stopped
+2025-12-27T10:25:32.285+08:00  INFO 19728 --- [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] o.apache.kafka.common.metrics.Metrics    : Metrics scheduler closed
+2025-12-27T10:25:32.285+08:00  INFO 19728 --- [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2025-12-27T10:25:32.285+08:00  INFO 19728 --- [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] o.apache.kafka.common.metrics.Metrics    : Metrics reporters closed
+2025-12-27T10:25:32.288+08:00  INFO 19728 --- [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] o.a.kafka.common.utils.AppInfoParser     : App info kafka.consumer for consumer-student-group-2 unregistered
+2025-12-27T10:25:32.288+08:00  INFO 19728 --- [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : student-group: Consumer stopped
+2025-12-27T10:25:32.374+08:00  INFO 19728 --- [SpringApplicationShutdownHook] o.a.k.clients.producer.KafkaProducer     : [Producer clientId=producer-1] Closing the Kafka producer with timeoutMillis = 30000 ms.
+2025-12-27T10:25:32.377+08:00  INFO 19728 --- [SpringApplicationShutdownHook] o.apache.kafka.common.metrics.Metrics    : Metrics scheduler closed
+2025-12-27T10:25:32.377+08:00  INFO 19728 --- [SpringApplicationShutdownHook] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2025-12-27T10:25:32.378+08:00  INFO 19728 --- [SpringApplicationShutdownHook] o.apache.kafka.common.metrics.Metrics    : Metrics reporters closed
+2025-12-27T10:25:32.378+08:00  INFO 19728 --- [SpringApplicationShutdownHook] o.a.kafka.common.utils.AppInfoParser     : App info kafka.producer for producer-1 unregistered
+2025-12-27T10:25:32.383+08:00  INFO 19728 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-12-27T10:25:32.387+08:00  INFO 19728 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-12-27T10:25:32.406+08:00  INFO 19728 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
